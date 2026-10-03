@@ -2,7 +2,7 @@
 
 **Module Lead Software Engineer** | Full Stack Developer | 8+ Years Experience
 
-📍 Thane, India &nbsp;|&nbsp; 📧 pankajds417@gmail.com &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/pankaj-salunkhe)
+📍 Thane, India &nbsp;| 📧 [LinkedIn](https://www.linkedin.com/in/pankaj-salunkhe)
 
 ---
 
